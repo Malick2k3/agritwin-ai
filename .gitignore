@@ -29,4 +29,5 @@ Thumbs.db
 tmp/
 uploads/
 artifacts/
-models/
+/models/
+backend/agritwin-test-uploads-*/
