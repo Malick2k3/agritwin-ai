@@ -8,6 +8,8 @@ class Settings(BaseSettings):
     app_env: str = "development"
     app_debug: bool = True
     secret_key: str = "change-me"
+    auth_cookie_name: str = "agritwin_session"
+    auth_token_expiry_minutes: int = 60 * 24 * 7
     database_url: str = "postgresql://postgres:postgres@localhost:5432/agritwin"
     upload_dir: str = "./uploads"
     allowed_image_types: str = "image/jpeg,image/png"
